@@ -1,0 +1,18 @@
+# dsh-scapi-media bundle patch.
+# One Host row. The API key is never written here: it lives in the DSH
+# credential store under SCAPI_API_KEY, entered by the user.
+- insert:
+    - id: scapi-media
+      name: dsh-scapi-media
+      config:
+        defaultImageModel: gpt_2.6
+        defaultVideoModel: omni_flash_1.2
+        outputDir: scapi
+        pollIntervalSeconds: 5
+        pollTimeoutSeconds: 600
+        downloadResults: true
+        # Amounts are plain numbers the user may change at any time.
+        budgetPerCallCny: 3
+        budgetPerSessionCny: 30
+        maxVideoDuration: 10
+        allowVideo: true

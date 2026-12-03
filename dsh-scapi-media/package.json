@@ -1,0 +1,52 @@
+﻿{
+  "name": "dsh-scapi-media",
+  "version": "0.3.0",
+  "description": "Generate images and short videos through SCAPI from DSH, with a per-call and per-session spend cap, a call log with previews beside the composer, and the API key kept in the DSH credential store.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "src",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "assets",
+    "screenshots.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "scapi",
+    "image-generation",
+    "video-generation",
+    "ai-media"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ixww/dsh-plugins.git",
+    "directory": "dsh-scapi-media"
+  },
+  "homepage": "https://github.com/ixww/dsh-plugins/tree/main/dsh-scapi-media#readme"
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="SCAPI media">
+  <title>SCAPI media</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b6ea5"/>
+      <stop offset="1" stop-color="#1d3c5c"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#sky)"/>
+  <!-- film / frame outline -->
+  <rect x="12" y="16" width="40" height="28" rx="4" fill="none" stroke="#eaf2fb" stroke-width="2.5"/>
+  <!-- play triangle: video -->
+  <path d="M28 24 L40 30 L28 36 Z" fill="#eaf2fb"/>
+  <!-- sprocket holes: film strip -->
+  <rect x="15" y="47" width="4" height="4" rx="1" fill="#9dc0e0"/>
+  <rect x="23" y="47" width="4" height="4" rx="1" fill="#9dc0e0"/>
+  <rect x="31" y="47" width="4" height="4" rx="1" fill="#9dc0e0"/>
+  <rect x="39" y="47" width="4" height="4" rx="1" fill="#9dc0e0"/>
+  <rect x="47" y="47" width="2" height="4" rx="1" fill="#9dc0e0"/>
+  <!-- sun / image accent -->
+  <circle cx="46" cy="23" r="3" fill="#f2c14e"/>
+</svg>

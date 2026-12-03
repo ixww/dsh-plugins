@@ -1,0 +1,23 @@
+﻿node_modules
+*.log
+.DS_Store
+.DS_Store?
+Thumbs.db
+
+# Local runtime state a test or a run may leave behind
+.scapi-media/
+
+# Credentials never belong in this repo. The API key lives in the DSH
+# credential store at ~/.dsh/.credentials.yaml, outside every checkout.
+.credentials.yaml
+.credentials.yml
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local tooling (portable gh binary), never committed
+.tools/
