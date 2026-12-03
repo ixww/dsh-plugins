@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "dsh-scapi-media",
   "version": "0.3.0",
   "description": "Generate images and short videos through SCAPI from DSH, with a per-call and per-session spend cap, a call log with previews beside the composer, and the API key kept in the DSH credential store.",
